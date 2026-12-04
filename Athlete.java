@@ -7,6 +7,7 @@ public class Athlete {
     
     public String name;
     public int knowledge;
+    public int score;
 
     public Athlete (ArrayList<String> st){
         this(st.get(0), Integer.parseInt(st.get(1)), Integer.parseInt(st.get(2)), Integer.parseInt(st.get(3)));
@@ -33,5 +34,8 @@ public class Athlete {
     }
     public int getKnowlege() {
         return(knowledge);
+    }
+    public int score(){
+        return(score);
     }
 }
